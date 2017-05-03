@@ -3,7 +3,7 @@
 TL: [angela](https://github.com/angelairfani)
 
 _02 May_
-- API overview and message example is posted [API Overview](https://github.com/angelairfani/rms-backend/wiki/API-Overview)
+- API overview and message example is posted [API Overview](https://github.com/angelairfani/rms-backend/wiki)
 - start working on backlog, try to do backlog refinement meeting but I don't think it run well, mostly due to my inexperience on running this meeting and since all participants are developer its kinda too technically
 - We agreed on store (domain store) and boiler plate/starter kit selection
 ![pbi](img/pbi-img.jpg)
