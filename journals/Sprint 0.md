@@ -9,6 +9,7 @@ _27 April_
 
 _28 April_
 - Continue on backend selection
+- Discussion on technology we used, worth to highlight is whether we want to use HAL or not, we decide not at the moment
 - Consideration in backend code based selection: fully functional (have a working front end) and somehow the most decisive criteria is already implement eTag or versioning :D
 - Angela backend repo is selected and became the team lead of the first sprint
 - Angela will make the API overview and message example
